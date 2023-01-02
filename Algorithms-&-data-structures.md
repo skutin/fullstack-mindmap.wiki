@@ -1,5 +1,3 @@
-# Algorithms & data structures
-
 #### Common data structures
 - Array
 - Queue (FIFO principle, First-in First-out)
